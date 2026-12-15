@@ -187,3 +187,26 @@ img {
 .about-menu-btn:hover {
     background-color: #bd6877;
 }
+
+/* Middle of Homepage, more about bakery */
+.about-us{
+    align-items: center;
+    gap: 50px;
+    display: flex;
+    border-radius: 15px;
+    padding: 20px;
+    background-color: #f8deda;
+    justify-content: center;
+    flex-wrap: nowrap;
+}
+
+
+.about-us-card{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.feature-content{
+    
+}
