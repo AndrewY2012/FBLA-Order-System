@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cart | The Sweet Crumb</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/cart.css">
+    <script src="cart.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>The Sweet Crumb</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+
+    <!-- CART -->
+    <main class="cart-container">
+
+        <h2>Your Cart</h2>
+
+
+        <!-- JAVASCRIPT ADDS CART ITEMS HERE -->
+        <div id="cart-items"></div>
+
+        <!-- PRICE SUMMARY -->
+        <div class="subtotal">
+            Subtotal: $<span id="subtotal">0.00</span>
+        </div>
+
+        <div class="cart-summary">
+            <p>Estimated tax</p>
+            <p>$<span id="tax">0.00</span></p>
+
+            <h3>Total</h3>
+            <h3>$<span id="total">0.00</span></h3>
+        </div>
+
+        <!-- CART BUTTONS -->
+        <div class="cart-buttons">
+            <a href="menu.html" class="continue-button">
+                Continue Shopping
+            </a>
+
+            <a href="checkout.html" class="checkout-button">
+                Proceed to Checkout →
+            </a>
+        </div>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>The Sweet Crumb · Baked with Love </p>
+    </footer>
+
+</body>
+</html>

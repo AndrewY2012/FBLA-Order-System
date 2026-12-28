@@ -1,3 +1,4 @@
+/* General Styles */
 *{
     box-sizing: border-box;
 }
@@ -11,6 +12,10 @@ body {
 
 h1,h2,h3{
     color:black
+}
+
+a {
+    text-decoration: none;
 }
 
 /* Header */
@@ -70,10 +75,49 @@ nav a:hover{
     border-radius: 10px;
 }
 
+/* Button */
 .button{
     background-color: pink;
     padding: 10px;
     border-radius: 5px;
     color: white;
     text-decoration: none;
+}
+
+.button:hover{
+    background-color: blue;
+}
+
+/* Features */
+
+.features{
+    display: flex;
+    gap: 20px;
+    padding:20px;
+    justify-content: space-around;
+    text-align: center;
+    background-color: lightgray;
+}
+
+.features div{
+    background-color: purple;
+    padding: 10px;
+    border-radius: 5px;
+    flex: 1;
+}
+
+/* About */
+.about{
+    padding: 20px;
+    background-color: lightblue;
+    border-radius: 5px;
+}
+
+
+/* Footer */
+footer{
+    text-align: center;
+    padding: 10px;
+    background-color: lightgray;
+    border-top: 2px solid brown;
 }
