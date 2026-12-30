@@ -1,0 +1,117 @@
+
+/* CHECKOUT PAGE */
+
+.checkout-container {
+    margin: 25px;
+}
+
+.checkout-container h2 {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 30px;
+}
+
+
+/* MAIN LAYOUT */
+
+.checkout-layout {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+
+/* CUSTOMER INFORMATION */
+
+.customer-info {
+    flex: 1.5;
+    background-color: #fff0e9;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.customer-info h3 {
+    font-size: 22px;
+    margin-top: 5px;
+    margin-bottom: 20px;
+}
+
+
+/* FORM LABELS AND INPUTS */
+
+.customer-info label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.customer-info input,
+.customer-info select {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #e9b1b1;
+    border-radius: 7px;
+    font-size: 16px;
+    background-color: white;
+    color: #542d25;
+}
+
+
+/* PLACE ORDER BUTTON */
+
+.place-order-button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 15px;
+    background-color: #d9828e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.place-order-button:hover {
+    background-color: #bd6877;
+}
+
+
+/* ORDER SUMMARY */
+
+.order-summary {
+    flex: 1;
+    background-color: #f8dede;
+    padding: 25px;
+    border-radius: 12px;
+}
+
+.order-summary h3 {
+    font-size: 22px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+
+/* ORDER SUMMARY ROWS */
+
+.summary-row {
+    display: flex;
+    justify-content: space-between;
+    margin: 15px 0;
+    font-size: 17px;
+}
+
+.order-summary hr {
+    border: none;
+    border-top: 1px solid #d9828e;
+    margin: 20px 0;
+}
+
+#checkout-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+    padding: 10px;
+}

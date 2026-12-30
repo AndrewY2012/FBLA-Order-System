@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Checkout | The Sweet Crumb</title>
+    <link rel="stylesheet" href="../css/styles.css ">
+    <link rel="stylesheet" href="../css/checkout.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h1>The Sweet Crumb</h1>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="menu.html">Menu</a>
+            <a href="cart.html">Cart</a>
+        </nav>
+    </header>
+    
+
+    <section class = "order-summary">
+        <h3>Order Summary</h3>
+<!-- JAVASCRIPT WILL DISPLAY PRODUCTS HERE -->
+            <div id="checkout-items"></div>
+
+                <hr>
+
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span>$<span id="checkout-subtotal">0.00</span></span>
+                </div>
+
+                <div class="summary-row">
+                    <span>Tax</span>
+                    <span>$<span id="checkout-tax">0.00</span></span>
+                </div>
+
+                <hr>
+
+                <div class="summary-row">
+                    <strong>Total</strong>
+                    <strong>$<span id="checkout-total">0.00</span></strong>
+                </div>
+
+    </section>
+    <!-- Checkout -->
+    <main class = "checkout">
+        <h2>Checkout</h2>
+
+            <!--Customer info -->
+            <form id="checkout-form">
+
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" required>
+
+                <button type="submit" class="place-order-button">
+                    Place Order
+                </button>
+            </form>
+    </main>
+
+    <footer>
+        <p>The Sweet Crumb · Baked with Love</p>
+    </footer>
+
+</body>
+
+
+        
+
+
+
+
+
