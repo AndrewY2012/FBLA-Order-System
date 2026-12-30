@@ -1,11 +1,31 @@
 #order-confirmed {
     color: green;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px bold;
 }
 #thanks {
     color: blue;
+    text-align: center;
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-weight: bold;
 }
 .back-link {
-    color: red;
-    text-decoration: none;
-    
+    width: 50%;
+    margin: 25px auto 0;
+    padding: 15px;
+    background-color: #d9828e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.back-link:hover {
+    background-color: #bd6877;
 }
