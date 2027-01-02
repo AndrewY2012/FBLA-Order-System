@@ -1,3 +1,5 @@
+// use to refresh amounts: localStorage.removeItem("cart");
+
 let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
 const cartItems = document.getElementById("cart-items");
@@ -22,7 +24,6 @@ function displayCart() {
             <h3>${item.name}</h3>
             <p>Price: $${item.price.toFixed(2)}</p>
             <p>Quantity: ${item.quantity}</p>
-            <p>Subtotal: $${itemTotal.toFixed(2)}</p>
         
         `;
 
@@ -35,7 +36,6 @@ function displayCart() {
 
     //FINAL total
     const total = subtotal + tax;
-
     subtotalElement.textContent = subtotal.toFixed(2);
     taxElement.textContent = tax.toFixed(2);
     totalElement.textContent = total.toFixed(2);

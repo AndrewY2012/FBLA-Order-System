@@ -29,6 +29,7 @@ addButtons.forEach(button => {
 
         //sAve in cart + message
         localStorage.setItem("cart", JSON.stringify(cart));
+
         alert(name + " added to cart!");
 
     });
